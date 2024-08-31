@@ -12,7 +12,14 @@ maven {
 
 Once you have added that you will add the mod implementation to the `dependencies`
 ```
-modImplementation("maven.modrinth:sodium:${project.sodium_version}")
+modImplementation("maven.modrinth:ztrolixlibs:${project.zlibs_version}")
+```
+
+### Add the verion of mod in `gradle.properties`
+
+Add the mod as a dependency to `depends`
+```
+zlibs_version=2.0.0-Beta.10
 ```
 
 ### Require the mod in `fabric.mod.json`
