@@ -1,3 +1,10 @@
+### Imports
+
+To get started add the import
+```
+import com.ztrolix.zlibs.api.custom;
+```
+
 ### Custom Blocks
 
 To make a custom item you add `custom.Block()` to the Mod Initializer
