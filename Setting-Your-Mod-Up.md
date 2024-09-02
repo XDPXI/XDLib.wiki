@@ -19,7 +19,7 @@ modImplementation("maven.modrinth:ztrolixlibs:${project.zlibs_version}")
 
 Add the mod as a dependency to `depends`
 ```
-zlibs_version=2.0.0-Beta.10
+zlibs_version=2.0.0-Beta.12
 ```
 
 ### Require the mod in `fabric.mod.json`
