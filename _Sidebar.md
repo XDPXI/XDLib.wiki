@@ -13,3 +13,12 @@
 - [Items](https://github.com/ZtrolixGit/ZtrolixLibs/wiki/Custom-Blocks-&-Items#custom-items)
 - [Armor](https://github.com/ZtrolixGit/ZtrolixLibs/wiki/Custom-Blocks-&-Items#custom-armor)
 - [Weapons](https://github.com/ZtrolixGit/ZtrolixLibs/wiki/Custom-Blocks-&-Items#custom-weapons)
+
+#### [**Language Utilities**](https://github.com/ZtrolixGit/ZtrolixLibs/wiki/Language-Utilities)
+- [Get Language](https://github.com/ZtrolixGit/ZtrolixLibs/wiki/Language-Utilities#get-language)
+
+#### [**Markdown**](https://github.com/ZtrolixGit/ZtrolixLibs/wiki/Markdown)
+- [Parse](https://github.com/ZtrolixGit/ZtrolixLibs/wiki/Markdown#markdown-parsing)
+
+#### [**Popups**](https://github.com/ZtrolixGit/ZtrolixLibs/wiki/Popups)
+- [Show Popups](https://github.com/ZtrolixGit/ZtrolixLibs/wiki/Popups#show-popups)
