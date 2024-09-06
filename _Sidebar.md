@@ -9,6 +9,7 @@
 - [fabric.mod.json](https://github.com/ZtrolixGit/ZtrolixLibs/wiki/Setting-Your-Mod-Up#require-the-mod-in-fabricmodjson)
 
 #### [**Custom Items**](https://github.com/ZtrolixGit/ZtrolixLibs/wiki/Custom-Blocks-&-Items)
+- [Item Groups](https://github.com/ZtrolixGit/ZtrolixLibs/wiki/Custom-Blocks-&-Items#custom-item-groups)
 - [Blocks](https://github.com/ZtrolixGit/ZtrolixLibs/wiki/Custom-Blocks-&-Items#custom-blocks)
 - [Items](https://github.com/ZtrolixGit/ZtrolixLibs/wiki/Custom-Blocks-&-Items#custom-items)
 - [Armor](https://github.com/ZtrolixGit/ZtrolixLibs/wiki/Custom-Blocks-&-Items#custom-armor)
