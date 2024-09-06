@@ -5,7 +5,6 @@ To get started add the import
 import com.ztrolix.zlibs.api.custom;
 import net.minecraft.block.Block;
 import net.minecraft.item.*;
-import java.util.Arrays;
 import java.util.List;
 ```
 
@@ -13,7 +12,7 @@ import java.util.List;
 
 To make a custom item you add `custom.ItemGroup()` to the Mod Initializer
 ```
-List<Item> items = Arrays.asList(
+List<Item> items = List.of(
         exampleBlock,
         exampleItem,
         exampleArmor,
