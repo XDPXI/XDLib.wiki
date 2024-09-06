@@ -25,7 +25,7 @@ custom.ItemGroup("example_group", MOD_ID, exampleItem, items);
 
 To make a custom item you add `custom.Block()` to the Mod Initializer
 ```
-Block exampleBlock = custom.Block("exampleBlock", MOD_ID, ItemGroups.TOOLS);
+Item exampleBlock = custom.Block("exampleBlock", MOD_ID, ItemGroups.TOOLS);
 ```
 
 ### Custom Items
