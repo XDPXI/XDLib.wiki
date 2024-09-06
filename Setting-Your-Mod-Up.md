@@ -26,5 +26,5 @@ zlibs_version=2.0.0-Beta.17
 
 Add the mod as a dependency to `depends`
 ```
-"ztrolix-libs": "*"
+"ztrolix-libs": "2.0.0-Beta.17"
 ```
