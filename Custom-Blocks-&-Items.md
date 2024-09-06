@@ -47,5 +47,5 @@ Item exampleWeapon = custom.Weapon("exampleWeapon", MOD_ID, ItemGroups.TOOLS);
 
 To make a custom item you add `custom.Armor()` to the Mod Initializer
 ```
-Item exampleArmor = custom.Armor("exampleArmor", MOD_ID, ItemGroups.TOOLS);
+Item exampleArmor = custom.Armor("exampleArmor", MOD_ID, ArmorMaterials.DIAMOND, ArmorItem.Type.BOOTS, ItemGroups.TOOLS);
 ```
