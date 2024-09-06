@@ -5,13 +5,21 @@ To get started add the import
 import com.ztrolix.zlibs.api.custom;
 import net.minecraft.block.Block;
 import net.minecraft.item.*;
+import java.util.Arrays;
+import java.util.List;
 ```
 
 ### Custom Item Groups
 
 To make a custom item you add `custom.ItemGroup()` to the Mod Initializer
 ```
-custom.ItemGroup("example_group", MOD_ID, exampleItem);
+List<Item> items = Arrays.asList(
+        exampleBlock,
+        exampleItem,
+        exampleArmor,
+        exampleWeapon
+);
+custom.ItemGroup("example_group", MOD_ID, exampleItem, items);
 ```
 
 ### Custom Blocks
