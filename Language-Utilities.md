@@ -9,5 +9,12 @@ import com.ztrolix.zlibs.api.client.languageUtil;
 
 To get the language that the client is using you can call the `getLang()`
 ```
-getLang()
+languageUtil.getLang();
+```
+
+### Set Language
+
+To set the language that the client is using you can call the `setLang()`
+```
+languageUtil.setLang("en_us");
 ```
