@@ -17,6 +17,7 @@
 
 #### [**Language Utilities**](https://github.com/ZtrolixGit/ZtrolixLibs/wiki/Language-Utilities)
 - [Get Language](https://github.com/ZtrolixGit/ZtrolixLibs/wiki/Language-Utilities#get-language)
+- [Set Language](https://github.com/ZtrolixGit/ZtrolixLibs/wiki/Language-Utilities#set-language)
 
 #### [**Markdown**](https://github.com/ZtrolixGit/ZtrolixLibs/wiki/Markdown)
 - [Parse](https://github.com/ZtrolixGit/ZtrolixLibs/wiki/Markdown#markdown-parsing)
