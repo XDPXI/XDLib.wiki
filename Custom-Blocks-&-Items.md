@@ -21,6 +21,17 @@ List<Item> items = List.of(
 custom.ItemGroup("example_group", MOD_ID, exampleItem, items);
 ```
 
+To add a custom item to the Item Group Without creating another one
+```
+List<Item> items = List.of(
+        exampleBlock,
+        exampleItem,
+        exampleArmor,
+        exampleWeapon
+);
+custom.ItemGroup("example_group", MOD_ID, items);
+```
+
 ### Custom Blocks
 
 To make a custom item you add `custom.Block()` to the Mod Initializer
