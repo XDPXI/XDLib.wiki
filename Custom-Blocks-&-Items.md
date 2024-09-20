@@ -21,7 +21,7 @@ List<Item> items = List.of(
 custom.ItemGroup("example_group", MOD_ID, exampleItem, items);
 ```
 
-To add a custom item to the Item Group Without creating another one
+Adding a custom item to the Item Group without creating another one
 ```
 List<Item> items = List.of(
         exampleBlock,
