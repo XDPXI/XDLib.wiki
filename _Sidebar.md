@@ -24,3 +24,6 @@
 
 #### [**Popups**](https://github.com/ZtrolixGit/ZtrolixLibs/wiki/Popups)
 - [Show Popups](https://github.com/ZtrolixGit/ZtrolixLibs/wiki/Popups#show-popups)
+
+#### [**Loader**](https://github.com/ZtrolixGit/ZtrolixLibs/wiki/Loader)
+- [Is Mod Loaded](https://github.com/ZtrolixGit/ZtrolixLibs/wiki/Loader#is-mod-loaded)
