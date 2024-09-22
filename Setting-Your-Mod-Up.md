@@ -2,12 +2,7 @@
 
 Add the maven to your `repositories`
 ```
-maven {
-	url = "https://api.modrinth.com/maven"
-	content {
-		includeGroup "maven.modrinth"
-	}
-}
+maven { url "https://api.modrinth.com/maven" }
 ```
 
 Once you have added that you will add the mod implementation to the `dependencies`
@@ -19,12 +14,12 @@ modImplementation("maven.modrinth:ztrolixlibs:${project.zlibs_version}")
 
 Add the mod as a dependency to `depends`
 ```
-zlibs_version=2.0.0-Beta.21
+zlibs_version=2.0.0
 ```
 
 ### Require the mod in `fabric.mod.json`
 
 Add the mod as a dependency to `depends`
 ```
-"ztrolix-libs": "*"
+"ztrolix-libs": ">=2.0.0"
 ```
