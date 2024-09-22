@@ -29,7 +29,7 @@ List<Item> items = List.of(
         exampleArmor,
         exampleWeapon
 );
-custom.ItemGroup("example_group", MOD_ID, items);
+custom.AddToItemGroup("example_group", MOD_ID, items);
 ```
 
 ### Custom Blocks
