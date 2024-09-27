@@ -2,7 +2,7 @@
 
 To get started add the import
 ```
-import com.ztrolix.zlibs.api.client.languageUtil;
+import dev.xdpxi.xdlib.api.client.languageUtil;
 ```
 
 ### Get Language
