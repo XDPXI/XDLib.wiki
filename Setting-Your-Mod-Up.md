@@ -7,14 +7,14 @@ maven { url "https://api.modrinth.com/maven" }
 
 Once you have added that you will add the mod implementation to the `dependencies`
 ```
-modImplementation("maven.modrinth:ztrolixlibs:${project.zlibs_version}")
+modImplementation("maven.modrinth:xdlib:${project.xdlib_version}")
 ```
 
 ### Add the verion of mod in `gradle.properties`
 
 Add the mod as a dependency to `depends`
 ```
-zlibs_version=2.0.0
+xdlib_version=2.1.0
 ```
 
 ### Require the mod in `fabric.mod.json`
