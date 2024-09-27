@@ -2,7 +2,7 @@
 
 To get started add the import
 ```
-import com.ztrolix.zlibs.api.custom;
+import dev.xdpxi.xdlib.api.custom;
 import net.minecraft.block.Block;
 import net.minecraft.item.*;
 import java.util.List;
