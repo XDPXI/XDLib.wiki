@@ -1,6 +1,6 @@
-### Markdown Parsing
+### Markdown
 
-#### Client
+#### Parse
 
 To get started add the import
 ```
