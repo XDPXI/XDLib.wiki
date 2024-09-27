@@ -21,5 +21,5 @@ xdlib_version=2.1.0
 
 Add the mod as a dependency to `depends`
 ```
-"ztrolix-libs": ">=2.0.0"
+"xdlib": ">=2.0.0"
 ```
