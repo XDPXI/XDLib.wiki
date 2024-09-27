@@ -20,7 +20,7 @@
 - [Set Language](https://github.com/ZtrolixGit/ZtrolixLibs/wiki/Language-Utilities#set-language)
 
 #### [**Markdown**](https://github.com/ZtrolixGit/ZtrolixLibs/wiki/Markdown)
-- [Parse](https://github.com/ZtrolixGit/ZtrolixLibs/wiki/Markdown#markdown-parsing)
+- [Parse](https://github.com/Ztrolix/ZtrolixLibs/wiki/Markdown#parsing)
 
 #### [**Popups**](https://github.com/ZtrolixGit/ZtrolixLibs/wiki/Popups)
 - [Show Popups](https://github.com/ZtrolixGit/ZtrolixLibs/wiki/Popups#show-popups)
