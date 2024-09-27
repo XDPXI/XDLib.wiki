@@ -2,7 +2,7 @@
 
 To get started add the import
 ```
-import dev.xdpxi.xdlib.api.client.languageUtil;
+import dev.xdpxi.xdlib.api.languageUtil;
 ```
 
 ### Get Language
