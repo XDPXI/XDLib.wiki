@@ -2,7 +2,7 @@
 
 To get started add the import
 ```
-import com.ztrolix.zlibs.api.client.render;
+import dev.xdpxi.xdlib.api.render;
 ```
 
 ### Show Popups
