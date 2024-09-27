@@ -2,7 +2,7 @@
 
 To get started add the import
 ```
-import com.ztrolix.zlibs.api.client.loader;
+import dev.xdpxi.xdlib.api.loader;
 ```
 
 ### Is Mod Loaded
