@@ -14,7 +14,7 @@ network.postRequest("example.com" "{\"name\": \"John\", \"age\": 30}");
 
 ### Get Requests
 
-To send a post request to a URL you run `getRequest()`
+To send a get request to a URL you run `getRequest()`
 ```
 String example = network.getRequest("example.com");
 ```
