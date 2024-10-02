@@ -27,3 +27,7 @@
 
 #### [**Loader**](https://github.com/ZtrolixGit/ZtrolixLibs/wiki/Loader)
 - [Is Mod Loaded](https://github.com/ZtrolixGit/ZtrolixLibs/wiki/Loader#is-mod-loaded)
+
+#### [**Network**](https://github.com/ZtrolixGit/ZtrolixLibs/wiki/Network)
+- [Post Requests](https://github.com/ZtrolixGit/ZtrolixLibs/wiki/Network#post-requests)
+- [Get Requests](https://github.com/ZtrolixGit/ZtrolixLibs/wiki/Network#get-requests)
