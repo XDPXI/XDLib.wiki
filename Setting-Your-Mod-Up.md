@@ -14,12 +14,12 @@ modImplementation("maven.modrinth:xdlib:${project.xdlib_version}")
 
 Add the mod as a dependency to `depends`
 ```
-xdlib_version=2.1.2
+xdlib_version=2.1.3
 ```
 
 ### Require the mod in `fabric.mod.json`
 
 Add the mod as a dependency to `depends`
 ```
-"xdlib": ">=2.1.2"
+"xdlib": ">=2.1.3"
 ```
