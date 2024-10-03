@@ -31,3 +31,8 @@
 #### [**Network**](https://github.com/ZtrolixGit/ZtrolixLibs/wiki/Network)
 - [Post Requests](https://github.com/ZtrolixGit/ZtrolixLibs/wiki/Network#post-requests)
 - [Get Requests](https://github.com/ZtrolixGit/ZtrolixLibs/wiki/Network#get-requests)
+
+#### [**Convert**](https://github.com/ZtrolixGit/ZtrolixLibs/wiki/Convert)
+- [String](https://github.com/ZtrolixGit/ZtrolixLibs/wiki/Convert#convert-to-string)
+- [Int](https://github.com/ZtrolixGit/ZtrolixLibs/wiki/Convert#convert-to-int)
+- [Boolean](https://github.com/ZtrolixGit/ZtrolixLibs/wiki/Convert#convert-to-boolean)
