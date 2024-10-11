@@ -1,5 +1,3 @@
-# Wiki
-
 ## Mod
 
 #### [**Home**](https://github.com/ZtrolixGit/ZtrolixLibs/wiki)
