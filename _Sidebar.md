@@ -1,6 +1,6 @@
-## Wiki
+# Wiki
 
-### Mod
+## Mod
 
 #### [**Home**](https://github.com/ZtrolixGit/ZtrolixLibs/wiki)
 - [Welcome!](https://github.com/ZtrolixGit/ZtrolixLibs/wiki#welcome-to-the-zlibs-wiki)
@@ -39,4 +39,4 @@
 - [Int](https://github.com/ZtrolixGit/ZtrolixLibs/wiki/Convert#convert-to-int)
 - [Boolean](https://github.com/ZtrolixGit/ZtrolixLibs/wiki/Convert#convert-to-boolean)
 
-### Plugin
+## Plugin
