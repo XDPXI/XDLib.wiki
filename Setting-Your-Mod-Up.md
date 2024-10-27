@@ -43,3 +43,5 @@ Add the mod in `custom`
 > `modrinthID` is your URL ID or project ID
 
 > you can use https://argb-int-calculator.netlify.app/ for the `fillColor` and `outlineColor`
+
+> for `type` you can choose `release`, `beta` or `alpha`
