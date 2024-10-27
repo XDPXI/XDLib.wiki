@@ -29,6 +29,7 @@ Add the mod in `custom`
 "custom": {
   "xdlib": {
     "modrinthID": "id",
+    "type": "release",
     "badges": [
       {
         "name": "Badge",
