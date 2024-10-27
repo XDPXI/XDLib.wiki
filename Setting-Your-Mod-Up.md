@@ -14,12 +14,31 @@ modImplementation("maven.modrinth:xdlib:${project.xdlib_version}")
 
 Add the mod as a dependency to `depends`
 ```
-xdlib_version=2.1.4
+xdlib_version=2.4.0
 ```
 
 ### Require the mod in `fabric.mod.json`
 
 Add the mod as a dependency to `depends`
 ```
-"xdlib": ">=2.1.3"
+"xdlib": ">=2.4.0"
 ```
+
+Add the mod in `custom`
+```
+"custom": {
+  "xdlib": {
+    "modrinthID": "id",
+    "badges": [
+      {
+        "name": "Badge",
+        "fillColor": -16172759,
+        "outlineColor": -15698860
+      }
+    ]
+  }
+}
+```
+> `modrinthID` is your URL ID or project ID
+
+> you can use https://argb-int-calculator.netlify.app/ for the `fillColor` and `outlineColor`
