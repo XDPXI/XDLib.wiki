@@ -1,7 +1,9 @@
-# Mod
+# Home
 
 #### [**Home**](https://github.com/ZtrolixGit/ZtrolixLibs/wiki)
 - [Welcome!](https://github.com/ZtrolixGit/ZtrolixLibs/wiki#welcome-to-the-zlibs-wiki)
+
+# Mod
 
 #### [**Setup**](https://github.com/ZtrolixGit/ZtrolixLibs/wiki/Setting-Your-Mod-Up)
 - [build.gradle](https://github.com/ZtrolixGit/ZtrolixLibs/wiki/Setting-Your-Mod-Up#setup-your-buildgradle)
