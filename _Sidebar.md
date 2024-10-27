@@ -40,3 +40,7 @@
 - [Boolean](https://github.com/ZtrolixGit/ZtrolixLibs/wiki/Convert#convert-to-boolean)
 
 # Plugin
+
+#### [**Setup**](https://github.com/ZtrolixGit/ZtrolixLibs/wiki/Setting-Your-Plugin-Up)
+- [build.gradle](https://github.com/ZtrolixGit/ZtrolixLibs/wiki/Setting-Your-Plugin-Up#setup-your-buildgradle)
+- [gradle.properties](https://github.com/ZtrolixGit/ZtrolixLibs/wiki/Setting-Your-Plugin-Up#add-the-verion-of-mod-in-gradleproperties)
